@@ -1,0 +1,546 @@
+    <!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width,initial-scale=1" />
+      <title>Your Site</title>
+      <!-- Global site styles for shared navbar/topbar -->
+      <link rel="stylesheet" href="styles.css" />
+      <!-- Page-specific styles -->
+      <link rel="stylesheet" href="ExecutiveTeam.css" />
+    </head>
+    <body>
+      <!-- ================= TOP BAR ================= -->
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <p class="topbar__welcome">Welcome to RuralShores ( Countryside | Nationwide )</p>
+          <div class="topbar__social">
+            <span>Follow Us On:</span>
+            <a href="https://www.linkedin.com/company/ruralshores-business-services-pvt-ltd/" aria-label="LinkedIn" class="social" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.96v5.66H9.23V9h3.42v1.56h.05c.48-.9 1.66-1.86 3.41-1.86 3.65 0 4.33 2.4 4.33 5.54v6.21zM5.34 7.4a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.57V9h3.55v11.45z"/></svg>
+            </a>
+            <a href="https://x.com/ruralshores?s=21&t=cwTvFkYrVluAtUsp-YNQSQ" aria-label="Twitter/X" class="social" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.15 2H21l-6.27 7.17L22 22h-6.9l-4.5-5.88L5.43 22H2.58l6.75-7.72L2 2h7l4.07 5.41L18.15 2Zm-2.41 18h1.92L8.35 4h-2L15.74 20Z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@IndiaruralShores" aria-label="YouTube" class="social" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23 7.5s-.2-1.5-.8-2.2c-.8-.8-1.7-.8-2.1-.9C17.6 4 12 4 12 4h0s-5.6 0-8.1.4c-.4.1-1.3.1-2.1.9C1.1 6 1 7.5 1 7.5S.8 9.2.8 10.9v2.1C.8 14.7 1 16.4 1 16.4s.2 1.5.8 2.2c.8.8 1.9.8 2.4.9 1.7.2 7.8.4 7.8.4s5.6 0 8.1-.4c.4-.1 1.3-.1 2.1-.9.6-.7.8-2.2.8-2.2s.2-1.7.2-3.4v-2.1c0-1.7-.2-3.4-.2-3.4ZM9.8 14.8V7.9l6.4 3.5-6.4 3.4Z"/></svg>
+            </a>
+            <a href="https://m.facebook.com/100067908011650/" aria-label="Facebook" class="social" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.2 20.9v-7.3h2.5l.4-2.9h-2.9V8.7c0-.8.2-1.4 1.4-1.4H16V4.7c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8V10H7.7v2.9h2.4v7.3h3.1Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header id="siteHeader" class="header">
+    <div class="container nav">
+      <a href="index.html" class="nav__logo">
+        <img src="pic/Logo 580x236.png" alt="RuralShores logo" />
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="navMenu" class="nav__menu" aria-label="Main">
+        <ul class="menu">
+          <li><a class="link" href="index.html">Home</a></li>
+          <li><a class="link" href="index.html#services">Services</a></li>
+          <li class="has-dropdown">
+            <button class="link dropdown-toggle" aria-expanded="false">
+              About Us
+              <svg class="caret" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <ul class="dropdown">
+              <li><a href="OurStory.html">Our Story</a></li>
+              <li><a aria-current="page" href="ExecutiveTeam.html">Leadership</a></li>
+              <li><a href="OurCenters.html">Our Centers</a></li>
+            </ul>
+          </li>
+          <li><a class="link" href="career.html">Career</a></li>
+          <li><a class="link" href="index.html#blog2">Blog</a></li>
+          <li class="link"><a class="link" href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="NewsRoom.html" class="nav__news-btn">Newsroom</a>
+      <!-- CONTACT US button removed -->
+    </div>
+  </header>
+
+  <section id="leadership" class="section leaders-showcase" aria-labelledby="leadTitle">
+    <div class="container">
+      <header class="leaders-head">
+        <h2 id="leadTitle">Our Board</h2>
+        <p>Our board combines deep industry expertise with a shared commitment to
+          transforming rural communities through sustainable business practices and social impact.</p>
+      </header>
+
+      <div id="leaderFrames" class="leader-frames" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <script>
+    (function(){
+      // ===== Data: 5 frames =====
+      const LEADERS = [
+        {
+          name: "Murali Vullaganti",
+          role: "Co-Founder, Director",
+          bio: "Murali was formerly Managing Director of Xansa India, responsible for IT and BPO operations, and Regional Director, EDS Asia Pacific. He has been a strategy advisor to a number of IT and ITES companies in India and overseas. He is also Founder and Executive Chairman of PeopleShores Inc., USA, providing technology driven jobs to the economically challenged communities there.",
+          photo: "pic/Leadership Content.avif",
+          expertise: ["IT & BPO Operations","Strategic Advisory","Social Entrepreneurship","Technology Leadership"],
+          experience: [
+            "Managing Director – Xansa India",
+            "Regional Director – EDS Asia Pacific",
+            "Executive Chairman – PeopleShores Inc., USA"],
+          education: "Masters in Computer Science from Birla Institute of Technology, Pilani and Post Graduate from IIT, Kharagpur.",
+          linkedin: "https://www.linkedin.com/in/murali-vullaganti-a578371a/"
+        },
+        {
+          name: "G Srinivasan",
+          role: "Co-Founder, Director",
+          bio: "G.Srinivasan, Co-Founder & Director, has work experience of over 40 years, including 20 years in the Corporate sector in Finance, Planning and Marketing in Wimco, SRF and Wipro Finance; and the last 20 years in Strategic Financial Consulting and Investment Banking Advisory apart from social entrepreneurship. He is Co-Founder and Director of Dawn Consulting Group and a member and Partner in CDI Global Inc. a mid-market M & A Network with presence in 39 countries.",
+          photo: "pic/ShrinivasanCEO.jpeg",
+          expertise: ["Strategic Financial Consulting","Investment Banking","M&A Advisory","Social Entrepreneurship"],
+          experience: ["Co-Founder & Director - Dawn Consulting Group ","Partner - CDI Global Inc.","Corporate Finance - Wimco, SRF, Wipro"],
+          education: "Post Graduate Diploma in Management from Indian Institute of Management, Ahmedabad, after B.Com from Vivekananda College, Madras University..",
+          linkedin: "https://www.linkedin.com/in/srinivasan-g-6b1616/"
+        },
+        {
+          name: "Mohamed Amersi",
+          role: "Director",
+          bio: "Mohamed Amersi is a British businessman and philanthropist. Chairman of Inclusive Ventures Group, he is also Founder Chairman of Amersi Foundation. He is on the Board of few Corporations.",
+          photo: "pic/AmersiCEO.jpeg",
+          expertise: ["Business Leadership","Philanthropy","Corporate Governance","Strategic Investments"],
+          experience: ["Chairman - Inclusive Ventures Group","Founder Chairman - Amersi Foundation"],
+          education: "Medicine and law graduate from Cambridge and an Executive MBA from Said Business School, Oxford.",
+          linkedin: "https://www.linkedin.com/in/mohamed-amersi/"
+        },
+        {
+          name: "Arshad Sayyad",
+          role: "Director",
+          bio: "Arshad Sayyad headed Fidelity Investments and was Managing Director of business units in Accenture. Prior to that, he has worked in leadership roles in Wipro, Cap Gemini and Cognizant.",
+          photo: "pic/ArshadCEO.jpeg",
+          expertise: ["Investment Management","Cloud","Business Unit Leadership","Technology Consulting","Strategic Management"],
+          experience: ["Head - Fidelity Investments","Managing Director - Accenture","PLeadership roles - Wipro, Cap Gemini, Cognizant"],
+          education: "Engineer and MBA from Carnegie Mellon University.",
+          linkedin: "https://www.linkedin.com/in/arshadsayyad/"
+        },
+        {
+          name: "Shobhna Gupta",
+          role: "Director",
+          bio: "Shobhna Gupta has served as Chief Financial Officer in Multinational Organisations such as FedEx Middle East, Indian Sub Continent and Africa and the Mezzan Group, Middle East for more than 25 years. In retirement, she is serving as a Financial Advisor to large Social Service projects such as establishment of the World's first free of cost Medical College, a Teaching hospital and more than 30 world class Educational Institutions set up in India.",
+          photo: "pic/Leadership Ruralshores Mar 17 2023.avif",
+          expertise: ["Financial Leadership","BPO Operations","Social Service Projects","International Finance"],
+          experience: ["CFO - FedEx Middle East, Indian Sub Continent and Africa","CFO - Mezzan Group, Middle East"],
+          education: "Qualified as a Chartered Accountant (England & Wales) with KPMG in London. She also holds a Masters in Clinical Biochemistry from the University of Surrey in the UK.",
+          linkedin: "https://www.linkedin.com/in/shobhna-gupta-99022310/"
+        },
+      ];
+
+      const wrap = document.getElementById('leaderFrames');
+      if(!wrap) return;
+
+      const iconBriefcase = '<span class="ic">🏢</span>';
+      const iconSpark     = '<span class="ic">✨</span>';
+      const iconCap       = '<span class="ic">🎓</span>';
+
+      const card = (p) => `
+        <article class="lframe reveal">
+          <figure class="lmedia"><img src="${p.photo}" alt="${p.name}"></figure>
+          <div class="lmeta">
+            <div class="l-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+              <h3 class="l-name" style="margin:0;">${p.name}</h3>
+              <a class="btn btn--li" href="${p.linkedin||'#'}" target="_blank" rel="noopener" aria-label="View ${p.name} on LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 112.5 1 2.5 2.5 0 014.98 3.5zM.5 8h4v15h-4zm7.5 0h3.8v2.1h.05c.53-1.02 1.83-2.1 3.77-2.1 3.78 0 5.38 2.17 5.38 5.94V23h-4v-7.8c0-1.87-.03-4.28-2.61-4.28-2.61 0-3.01 2.04-3.01 4.15V23H8z"/></svg>
+              </a>
+            </div>
+            <p class="lrole">${iconBriefcase}<span>${p.role}</span></p>
+            <p class="lbio">${p.bio}</p>
+
+            <div class="lblock">
+              <h4>${iconSpark}<span>Areas of Expertise</span></h4>
+              <div class="tags">${(p.expertise||[]).map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+            </div>
+
+            <div class="lblock">
+              <h4><span class="ic" style="color:#22c55e">🗂</span><span>Key Roles & Experience</span></h4>
+              <ul class="lxp">${(p.experience||[]).map(i=>`<li>${i}</li>`).join('')}</ul>
+            </div>
+
+            <div class="lblock edu">
+              <h4>${iconCap}<span>Education</span></h4>
+              <p>${p.education||''}</p>
+            </div>
+          </div>
+        </article>
+      `;
+
+      wrap.innerHTML = LEADERS.map(card).join('');
+
+      // nice reveal on scroll
+      const io = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target);} });
+      }, { threshold: 0.15 });
+      wrap.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    })();
+  </script>
+
+  <!-- ============== EXECUTIVE TEAM ============== -->
+  <section id="executive-team" class="section exec-team" aria-labelledby="execTitle">
+    <div class="container">
+      <header class="exec-head">
+        <h2 id="execTitle">Executive Team</h2>
+        <p>Our board blends deep industry expertise with a shared commitment to rural impact and enterprise-grade outcomes.</p>
+      </header>
+
+      <!-- CARD 1 - Tarun Singhal -->
+      <article class="e-card reveal">
+        <figure class="e-media">
+          <img src="misc/Tarun Singhal.jpeg" alt="Tarun Singhal">
+        </figure>
+        <div class="e-body">
+          <div class="e-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <h3 class="e-name" style="margin:0;">Tarun Singhal</h3>
+            <a class="btn-li" href="https://in.linkedin.com/in/tarun-singhal-4625551" target="_blank" rel="noopener" aria-label="Colonel Ravi Gupta on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 112.5 1 2.5 2.5 0 014.98 3.5zM.5 8h4v15h-4zm7.5 0h3.8v2.1h.05c.53-1.02 1.83-2.1 3.77-2.1 3.78 0 5.38 2.17 5.38 5.94V23h-4v-7.8c0-1.87-.03-4.28-2.61-4.28-2.61 0-3.01 2.04-3.01 4.15V23H8z"/></svg>
+            </a>
+          </div>
+          <p class="e-role">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v1H5a2 2 0 0 0-2 2v8a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-8a2 2 0 0 0-2-2h-2V7a5 5 0 0 0-5-5Zm0 2a3 3 0 0 1 3 3v1H9V7a3 3 0 0 1 3-3Z"/></svg>
+            Group CEO
+          </p>
+
+          <p class="e-bio">
+            Tarun is a high-energy, entrepreneurial growth leader with 30+ years of global experience in sales, operations, and ecosystem influence. He has scaled businesses to multi-million-dollar revenues, built lasting CXO relationships across industries, and pioneered models like “Marketing as a Service.” At RuralShores, he is shaping inclusive, innovative futures.
+
+          </p>
+
+          <div class="e-block">
+            <h4><span>✨</span> Areas of Expertise</h4>
+            <div class="tags">
+              <span class="tag">Leadership</span>
+              <span class="tag">Integrated Sales & Operations</span>
+              <span class="tag">Ecosystem & CXO Engagement</span>
+              <span class="tag">Business Transformation & Scaling</span>
+              <span class="tag">Market Strategy & Revenue Growth</span>
+            </div>
+          </div>
+
+          <div class="e-block">
+            <h4><span>📁</span> Key Roles & Experience</h4>
+            <ul class="list">
+              <li>Leadership roles at Sopra Steria, HCL, and Perot Systems</li>
+              <li>Senior management at Oracle and CA Technologies</li>
+              <li>Business scaling at Mobile Systems International (acquired by Ericsson)</li>
+            </ul>
+          </div>
+
+          <div class="e-block">
+            <h4><span>🎓</span> Education</h4>
+            <p style="margin: 2px 0; line-height: 1.2;">MBA, Business Administration and Marketing</p>
+            <p style="margin: 2px 0; line-height: 1.2;">Chevening Scholar, Alliance Manchester Business School</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- CARD 2 - Maharaja Gokulavasan -->
+      <article class="e-card reveal">
+        <figure class="e-media">
+          <img src="pic/Maharaja Full Pic Jul 7 2023.avif" alt="Maharaja Gokulavasan portrait">
+        </figure>
+        <div class="e-body">
+          <div class="e-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <h3 class="e-name" style="margin:0;">Maharaja Gokulavasan</h3>
+            <a class="btn-li" href="https://www.linkedin.com/in/maharaja-gokulavasan-b0445743/" target="_blank" rel="noopener" aria-label="Maharaja Gokulavasan on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 112.5 1 2.5 2.5 0 014.98 3.5zM.5 8h4v15h-4zm7.5 0h3.8v2.1h.05c.53-1.02 1.83-2.1 3.77-2.1 3.78 0 5.38 2.17 5.38 5.94V23h-4v-7.8c0-1.87-.03-4.28-2.61-4.28-2.61 0-3.01 2.04-3.01 4.15V23H8z"/></svg>
+            </a>
+          </div>
+          <p class="e-role">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v1H5a2 2 0 0 0-2 2v8a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-8a2 2 0 0 0-2-2h-2V7a5 5 0 0 0-5-5Zm0 2a3 3 0 0 1 3 3v1H9V7a3 3 0 0 1 3-3Z"/></svg>
+            Executive Vice President, Operations
+          </p>
+
+          <p class="e-bio">
+            A Loyola College (Chennai) alumnus with 34 years of experience, Maharaja has led operations in Ashok Leyland Finance, Karur Vysya Bank, IDBI Bank, HDFC Bank, TCS and Standard Chartered Scope International (20 years). Drawn by RuralShores’ mission, he joined in 2009 at the startup stage and has spent 14+ years delivering BPO & KPO services for strategic clients, while previously overseeing Service Excellence and Corporate Functions (HR, Finance, IT, Admin).
+          </p>
+
+          <div class="e-block">
+            <h4><span>✨</span> Areas of Expertise</h4>
+            <div class="tags">
+              <span class="tag">BPO & KPO Delivery</span>
+              <span class="tag">Banking & Financial Services</span>
+              <span class="tag">Service Excellence</span>
+              <span class="tag">Corporate Functions</span>
+              <span class="tag">Operations</span>
+            </div>
+          </div>
+
+          <div class="e-block">
+            <h4><span>📁</span> Key Roles & Experience</h4>
+            <ul class="list">
+              <li>Leadership roles - Ashok Leyland Finance, KVB, IDBI, HDFC Bank</li>
+              <li>Senior roles - Tata Consultancy Services; Standard Chartered Scope International</li>
+              <li>Executive Vice President - RuralShores (BPO & KPO delivery for strategic clients)</li>
+              <li>Led Service Excellence & Corporate Functions - HR, Finance, IT, Admin</li>
+            </ul>
+          </div>
+
+          <div class="e-block">
+            <h4><span>🎓</span> Education</h4>
+            <p>Bachelor’s - Loyola College, Chennai.</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- CARD 6 - Shobhit Sharma  -->
+      <article class="e-card reveal">
+        <figure class="e-media">
+          <img src="misc/Shobhit Sharma.jpeg" alt="Shobhit Sharma ">
+        </figure>
+        <div class="e-body">
+          <div class="e-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <h3 class="e-name" style="margin:0;">Shobhit Sharma</h3>
+            <a class="btn-li" href="https://www.linkedin.com/in/shobhit-sharma-a6712b4a/?originalSubdomain=in" target="_blank" rel="noopener" aria-label="Murali Vullaganti on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 112.5 1 2.5 2.5 0 014.98 3.5zM.5 8h4v15h-4zm7.5 0h3.8v2.1h.05c.53-1.02 1.83-2.1 3.77-2.1 3.78 0 5.38 2.17 5.38 5.94V23h-4v-7.8c0-1.87-.03-4.28-2.61-4.28-2.61 0-3.01 2.04-3.01 4.15V23H8z"/></svg>
+            </a>
+          </div>
+          <p class="e-role">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v1H5a2 2 0 0 0-2 2v8a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-8a2 2 0 0 0-2-2h-2V7a5 5 0 0 0-5-5Zm0 2a3 3 0 0 1 3 3v1H9V7a3 3 0 0 1 3-3Z"/></svg>
+            Head of Branding, Marketing and Communication
+          </p>
+
+          <p class="e-bio">
+            Shobhit Sharma is a visionary leader with 20+ years of experience in strategy, operations, HR, and social impact across India and the US. He has led large P&Ls, business transformations, and mission-driven ventures, balancing strong business acumen with empathy. His purpose-driven approach continues to create lasting organizational and community impact.
+
+          </p>
+
+          <div class="e-block">
+            <h4><span>✨</span> Areas of Expertise</h4>
+            <div class="tags">
+              <span class="tag">Strategy & Business Transformation</span>
+              <span class="tag">HR & Organizational Development</span>
+              <span class="tag">Social Impact & Community Building</span>
+              <span class="tag">Purpose-driven Leadership</span>
+            </div>
+          </div>
+
+          <div class="e-block">
+            <h4><span>📁</span> Key Roles & Experience</h4>
+            <ul class="list">
+              <li>Leadership roles in corporates and startups in India and the US</li>
+              <li>P&L ownership across mission-driven ventures</li>
+              <li>Transformational leadership in social enterprises</li>
+            </ul>
+          </div>
+
+          <div class="e-block">
+            <h4><span>🎓</span> Education</h4>
+            <p>Bachelor of Commerce - Delhi University</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- CARD 5 - Prem Aiyappa  -->
+      <article class="e-card reveal">
+        <figure class="e-media">
+          <img src="misc/Prem Aiyappa.png" alt="Prem Aiyappa ">
+        </figure>
+        <div class="e-body">
+          <div class="e-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <h3 class="e-name" style="margin:0;">Prem Aiyappa</h3>
+            <a class="btn-li" href="https://www.linkedin.com/in/prem-aiyappa-85564323/" target="_blank" rel="noopener" aria-label="G Srinivasan on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 112.5 1 2.5 2.5 0 014.98 3.5zM.5 8h4v15h-4zm7.5 0h3.8v2.1h.05c.53-1.02 1.83-2.1 3.77-2.1 3.78 0 5.38 2.17 5.38 5.94V23h-4v-7.8c0-1.87-.03-4.28-2.61-4.28-2.61 0-3.01 2.04-3.01 4.15V23H8z"/></svg>
+            </a>
+          </div>
+          <p class="e-role">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v1H5a2 2 0 0 0-2 2v8a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-8a2 2 0 0 0-2-2h-2V7a5 5 0 0 0-5-5Zm0 2a3 3 0 0 1 3 3v1H9V7a3 3 0 0 1 3-3Z"/></svg>
+            VP Operations
+          </p>
+
+          <p class="e-bio">
+            Prem Aiyappa has over 25 years of expertise in client engagement and delivery across domestic and international processes. With 15 years at RuralShores, he has grown from managing a center to heading service delivery for key accounts. His background in rural development fuels his understanding of the rural workforce.
+          </p>
+
+          <div class="e-block">
+            <h4><span>✨</span> Areas of Expertise</h4>
+            <div class="tags">
+              <span class="tag">Client Engagement & Service Delivery</span>
+              <span class="tag">Rural Workforce Development</span>
+              <span class="tag">Account Management</span>
+              <span class="tag">Process Optimization</span>
+            </div>
+          </div>
+            
+          <div class="e-block">
+            <h4><span>📁</span> Key Roles & Experience</h4>
+            <ul class="list">
+              <li>Service Delivery leadership at RuralShores</li>
+              <li>Client-facing roles across domestic and international processes</li>
+              <li>Specialized in agriculture-linked workforce management</li>
+            </ul>
+          </div>
+
+          <div class="e-block">
+            <h4><span>🎓</span> Education</h4>
+            <p>MBA - Welingkar Institute of Management</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- CARD 4 - Rajesh Tiwari  -->
+      <article class="e-card reveal">
+        <figure class="e-media">
+          <img src="misc/Rajesh Tiwari.jpeg" alt="Rajesh Tiwari ">
+        </figure>
+        <div class="e-body">
+          <div class="e-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <h3 class="e-name" style="margin:0;">Rajesh Tiwari</h3>
+            <a class="btn-li" href="https://www.linkedin.com/in/rajesh-tiwari-b7b62229/?originalSubdomain=in" target="_blank" rel="noopener" aria-label="Shobha Rao on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 112.5 1 2.5 2.5 0 014.98 3.5zM.5 8h4v15h-4zm7.5 0h3.8v2.1h.05c.53-1.02 1.83-2.1 3.77-2.1 3.78 0 5.38 2.17 5.38 5.94V23h-4v-7.8c0-1.87-.03-4.28-2.61-4.28-2.61 0-3.01 2.04-3.01 4.15V23H8z"/></svg>
+            </a>
+          </div>
+          <p class="e-role">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v1H5a2 2 0 0 0-2 2v8a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-8a2 2 0 0 0-2-2h-2V7a5 5 0 0 0-5-5Zm0 2a3 3 0 0 1 3 3v1H9V7a3 3 0 0 1 3-3Z"/></svg>
+            Associate Vice President
+          </p>
+
+          <p class="e-bio">
+            Rajesh Tiwari brings 20+ years of experience in managing BPO operations across E-commerce, Telecom, and Healthcare. With expertise in operations, training, quality, and project management, he has consistently optimized customer experience and business performance. At RuralShores, he continues to drive process excellence, efficiency, and sustainable growth through people-centric leadership.
+          </p>
+
+          <div class="e-block">
+            <h4><span>✨</span> Areas of Expertise</h4>
+            <div class="tags">
+              <span class="tag">BPO Operations Management</span>
+              <span class="tag">Customer Experience Optimization</span>
+              <span class="tag">Process Excellence & Project Management</span>
+              <span class="tag">Team Building & Leadership Development</span>
+            </div>
+          </div>
+
+          <div class="e-block">
+            <h4><span>📁</span> Key Roles & Experience</h4>
+            <ul class="list">
+              <li>Leadership roles at Digical – Operations &amp; Process Excellence</li>
+              <li>Senior management at Aegis (now Startek) – Customer Experience &amp; Training</li>
+              <li>Early career at Finedge – BPO Operations (2004 onward)</li>
+            </ul>
+          </div>
+
+          <div class="e-block">
+            <h4><span>🎓</span> Education</h4>
+            <p>Bachelor or Arts - IGNOU</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- CARD 7 - Raj Kumar Daheriya -->
+      <article class="e-card reveal">
+        <figure class="e-media">
+          <img src="pic/Raj Kumar Daheriya.jpg" alt="Raj Kumar Daheriya ">
+        </figure>
+        <div class="e-body">
+          <div class="e-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <h3 class="e-name" style="margin:0;">Raj Kumar Daheriya</h3>
+            <a class="btn-li" href="https://www.linkedin.com/in/rajkumar-daheriya-a8019547/" target="_blank" rel="noopener" aria-label="Raj Kumar Daheriya on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 112.5 1 2.5 2.5 0 014.98 3.5zM.5 8h4v15h-4zm7.5 0h3.8v2.1h.05c.53-1.02 1.83-2.1 3.77-2.1 3.78 0 5.38 2.17 5.38 5.94V23h-4v-7.8c0-1.87-.03-4.28-2.61-4.28-2.61 0-3.01 2.04-3.01 4.15V23H8z"/></svg>
+            </a>
+          </div>
+          <p class="e-role">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v1H5a2 2 0 0 0-2 2v8a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-8a2 2 0 0 0-2-2h-2V7a5 5 0 0 0-5-5Zm0 2a3 3 0 0 1 3 3v1H9V7a3 3 0 0 1 3-3Z"/></svg>
+            Head of Service Delivery – Insurance, RuralShores
+          </p>
+
+          <p class="e-bio">
+            Raj Kumar Daheriya, an MBA from Sri Sathya Sai Institute of Higher Learning, has over 15 years with RuralShores since its inception. He leads the Insurance vertical, driving operational excellence, elevating customer experience, and delivering consistent value with deep knowledge of the company’s operations, culture, and processes.
+          </p>
+
+          <div class="e-block">
+            <h4><span>✨</span> Areas of Expertise</h4>
+            <div class="tags">
+              <span class="tag">Service Delivery & Operations</span>
+              <span class="tag">Insurance Domain Management</span>
+              <span class="tag">Client Relationship & Customer Experience</span>
+              <span class="tag">Organizational Development</span>
+            </div>
+          </div>
+
+          <div class="e-block">
+            <h4><span>📁</span> Key Roles & Experience</h4>
+            <ul class="list">
+              <li>Service Delivery Leadership at RuralShores (15+ years)</li>
+              <li>Early career contributions across multiple departments at RuralShores</li>
+              <li>Foundational experience in scaling organizational processes (since inception)</li>
+            </ul>
+          </div>
+
+          <div class="e-block">
+            <h4><span>🎓</span> Education</h4>
+            <p>MBA, Sri Sathya Sai Institute of Higher Learning, Puttaparthi</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- CARD 3 - Neeraj Agarwal  -->
+      <article class="e-card reveal">
+        <figure class="e-media">
+          <img src="misc/Neeraj photo 2.jpg" alt="Neeraj Agarwal ">
+        </figure>
+        <div class="e-body">
+          <div class="e-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <h3 class="e-name" style="margin:0;">Neeraj Agarwal</h3>
+            <a class="btn-li" href="https://www.linkedin.com/in/neeraj-agarwal-706343/?originalSubdomain=in" target="_blank" rel="noopener" aria-label="Prem Aiyappa on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 112.5 1 2.5 2.5 0 014.98 3.5zM.5 8h4v15h-4zm7.5 0h3.8v2.1h.05c.53-1.02 1.83-2.1 3.77-2.1 3.78 0 5.38 2.17 5.38 5.94V23h-4v-7.8c0-1.87-.03-4.28-2.61-4.28-2.61 0-3.01 2.04-3.01 4.15V23H8z"/></svg>
+            </a>
+          </div>
+          <p class="e-role">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v1H5a2 2 0 0 0-2 2v8a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-8a2 2 0 0 0-2-2h-2V7a5 5 0 0 0-5-5Zm0 2a3 3 0 0 1 3 3v1H9V7a3 3 0 0 1 3-3Z"/></svg>
+            CEO
+          </p>
+
+          <p class="e-bio">
+            With over two decades at NIIT and an IIT Delhi education, Neeraj leads RSA in empowering rural youth with employability skills. Since 2013, he has driven large-scale skilling programs, corporate partnerships, and community development initiatives, transforming millions of lives and aligning workforce readiness with business needs.
+          </p>
+
+          <div class="e-block">
+            <h4><span>✨</span> Areas of Expertise</h4>
+            <div class="tags">
+              <span class="tag">Skilling & Workforce Development</span>
+              <span class="tag">Corporate Partnerships</span>
+              <span class="tag">Education & Training Models</span>
+              <span class="tag">Rural Empowerment</span>
+            </div>
+          </div>
+
+          <div class="e-block">
+            <h4><span>📁</span> Key Roles & Experience</h4>
+            <ul class="list">
+              <li>Leadership at RuralShores Skills Academy</li>
+              <li>Senior positions at NIIT Ltd</li>
+              <li>Partnering with corporates on workforce initiatives</li>
+            </ul>
+          </div>
+
+          <div class="e-block">
+            <h4><span>🎓</span> Education</h4>
+            <p>Graduate of IIT Delhi</p>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+  <script src="ExecutiveTeam.js"></script>
+</body>
+</html>

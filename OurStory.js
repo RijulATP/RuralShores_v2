@@ -21,7 +21,7 @@
         const target = Number(el.dataset.target || 0);
         const dur = 900; // ms
         const start = performance.now();
-  
+
         const tick = (t) => {
           const p = Math.min(1, (t - start) / dur);
           const val = Math.floor(target * (0.2 + 0.8 * p)); // ease-in-ish
@@ -34,13 +34,6 @@
     }, { threshold: 0.35 });
     counters.forEach(c => io2.observe(c));
   
-    // Optional: minimal nav dropdown handling (if you’re not already doing this globally)
-    const toggles = document.querySelectorAll('.dropdown-toggle');
-    toggles.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const exp = btn.getAttribute('aria-expanded') === 'true';
-        btn.setAttribute('aria-expanded', String(!exp));
-        btn.parentElement.classList.toggle('open', !exp);
-      });
-    });
+    // Note: Global nav dropdown handling is already implemented in `main.js`.
+    // Avoid adding page-specific dropdown listeners here to prevent double toggling.
   })();

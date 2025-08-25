@@ -66,6 +66,8 @@
   .nav__toggle span{display:block;width:18px;height:2px;background:var(--brand-dark);margin:4px 0;transition:transform .2s,opacity .2s}
   .nav__menu{display:flex;justify-content:flex-end}
   .menu{list-style:none;display:flex;align-items:center;gap:18px;margin:0;padding:0}
+  /* Utility: hidden on desktop (shown in mobile via media query) */
+  .hide-desktop{display:none}
   .link{color:var(--brand-dark);text-decoration:none;font-weight:600;letter-spacing:.2px;padding:10px 12px;display:inline-flex;align-items:center;gap:6px;border-radius:10px;transition:color .18s, background-color .18s}
   .link:hover{color:var(--brand-primary-600);background:rgba(244,111,93,.08)}
   .dropdown-toggle.link:hover{color:var(--brand-primary-600);background:rgba(244,111,93,.08)}
@@ -100,13 +102,27 @@
     .topbar__inner{flex-wrap:wrap;justify-content:center;gap:8px}
     .nav{grid-template-columns:auto auto auto}
     .nav > .nav__menu{grid-column:1 / -1}
-    .btn-cta{display:none}
+    .nav > .btn-cta{display:none}
     .nav__toggle{display:inline-flex}
     .nav__menu{grid-column:1 / -1;width:100%;display:none;background:#fff;border-top:1px solid rgba(2,6,23,.06)}
     .nav__menu.open{display:block}
     .menu{flex-direction:column;align-items:stretch;gap:4px;padding:10px 0}
     .menu>li{padding:2px 14px}
     .hide-desktop{display:block}
+    .nav__news-btn--mobile{
+      display:block;
+      width:100%;
+      text-align:center;
+      height:auto;
+      padding:10px 14px;
+      border-radius:999px;
+      font-weight:800;
+      background: linear-gradient(135deg, var(--brand-primary-light), var(--brand-primary) 45%, var(--brand-primary-600) 100%);
+      color:#fff;
+      box-shadow:0 10px 24px color-mix(in srgb, var(--brand-primary) 30%, #0000);
+      border:1px solid color-mix(in srgb, var(--brand-primary) 40%, #0000);
+    }
+    .nav__news-btn--mobile:hover{filter:brightness(1.03)}
     .has-dropdown>.dropdown{position:static;transform:none;border:0;box-shadow:none;padding:0;margin:6px 0 10px}
 
     /* Mobile: replace hamburger with "Menu" text */

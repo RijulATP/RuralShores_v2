@@ -336,12 +336,18 @@ document.addEventListener('click', (e) => {
   // --- 9 services (sample copy — tune freely)
   const SVCS = [
     {
-      id:'Content Moderation',
-      title:'Content Moderation',
-      img:'pic/image123456787654323456789.png',   
-      lead:'Creative content development, moderation, and management across digital platforms.      ',
-      bullets:['Content Creation','Content Moderation','Translation Services','Digital Marketing Support'],
-      details:`Content monitoring and tagging for a social media platform. Content localisation (Catalogues and User Generated Content) translation and transliteration and training the Machine Learning model for a leading e-commerce client.`,
+      id:'Content Moderation & Social Media Monitoring',
+      title:'Content Moderation & Social Media Monitoring',
+      img:'pic/blue2.jpg',
+      lead:'Delivering end-to-end digital content integrity through human expertise and intelligent automation.',
+      bullets:[
+        'Creative content development',
+        'Content management for digital platforms',
+        'Social media monitoring, tagging, and reporting',
+        'Real-time analysis and tagging of post and images',
+        'Comprehensive reporting with actionable insights to help manage online reputation, ensure regulatory compliance, and bolster data-driven communication strategies'
+      ],
+      details:`We combine human-in-the-loop workflows with smart tooling to ensure safe, compliant, and brand-aligned digital content across platforms—backed by timely insights and robust reporting.`,
     },
     {
       id:'Data Annotation (AI/ML)',
@@ -352,13 +358,20 @@ document.addEventListener('click', (e) => {
       details:`Our workforce enables AI/ML model development through accurate data tagging across text, image, audio, and video. This ensures enriched datasets that enhance automation, personalization, and predictive analytics for enterprises.`,
     },
     {
-      id:'Social Media Monitoring',
-      title:'Social Media Monitoring',
-      img:'pic/blue2.jpg',
-    
-      lead:'Listening and tagging user content across social channels.',
-      bullets:['Monitoring social media posts','Tracking user-generated content','Tagging traditional and modern media','Comprehensive reporting'],
-      details:`We deliver social media monitoring, tagging, and reporting services that track conversations and media content, enabling businesses to manage online reputation and build effective, data-driven communication strategies.`,
+      id:'Generative AI Services',
+      title:'Generative AI Services',
+      img:'pic/genAI.jpeg',
+      lead:'Empowering your business with secure and scalable AI solutions.',
+      bullets:[
+        'GenAI-driven content generation for text, images, and digital assets',
+        'Synthetic content detection',
+        'deepfake analysis, and enhanced media authenticity',
+        'Use-case design for multilingual AI',
+        'Personalized user experiences',
+        'Automation in support, marketing, and operations',
+        'Expertise in responsible AI deployment, data governance, and ethical compliance for safe, future-ready AI adoption'
+      ],
+      details:`From content generation to authenticity assurance, we design and deliver responsible GenAI solutions—covering use-case design, multilingual experiences, and automation across support, marketing, and operations.`,
     },
     {
       id:'Robotic Process Automation (RPA)',
@@ -554,18 +567,21 @@ document.addEventListener('click', (e) => {
   grid.innerHTML = markup;
 })();
 
-/* ===== Executive Team: data + render (6 cards) ===== */
+/* ===== Executive Team: data + render (9 cards) ===== */
 (function(){
   const grid = document.getElementById('executiveGrid');
   if (!grid) return;
 
-  // 6 executives (sample data)
+  // 9 executives (sample data)
   const EXECUTIVES = [
     { name: 'Tarun Singhal', role: 'Group Chief Executive Officer', photo: 'misc/Tarun Singhal.jpeg', linkedin: 'https://in.linkedin.com/in/tarun-singhal-4625551' },
     { name: 'Maharaja G', role: 'Executive Vice President; Operations ', photo: 'misc/Maharaja.jpg', linkedin: 'https://www.linkedin.com/in/maharaja-gokulavasan-b0445743/' },
-    { name: 'Shobhit Sharma', role: 'Senior Vice President; Branding, Marketing and Communications', photo: 'misc/Shobhit Sharma.jpeg', linkedin: 'https://www.linkedin.com/in/shobhit-sharma-a6712b4a/?originalSubdomain=in' },
-    { name: 'Prem Aiyappa', role: 'Vice President; Operations', photo: 'misc/Prem Aiyappa.png', linkedin: 'https://www.linkedin.com/in/prem-aiyappa-85564323/' },
+    { name: 'Shobhit Sharma', role: 'Head of Branding, Marketing and Communication', photo: 'misc/Shobhit Sharma.jpeg', linkedin: 'https://www.linkedin.com/in/shobhit-sharma-a6712b4a/?originalSubdomain=in' },
+    { name: 'Prem Aiyappa', role: 'Head; Business Enablement', photo: 'misc/Prem Aiyappa.png', linkedin: 'https://www.linkedin.com/in/prem-aiyappa-85564323/' },
+    { name: 'Himansu', role: 'Associate Vice President;Head of IT', photo: 'pic/himansu-head.jpeg', linkedin: 'https://www.linkedin.com/in/himansu-sekhar-malla-255145111/' },
+    { name: 'Sindhu Girish', role: 'Associate Vice President;Head of Human Resources', photo: 'pic/sindhugirish-head.png', linkedin: 'https://www.linkedin.com/in/sindhu-girish-8a739346' },
     { name: 'Rajesh Tiwari ', role: 'Associate Vice President; Operations', photo: 'misc/Rajesh Tiwari.jpeg', linkedin: 'https://www.linkedin.com/in/rajesh-tiwari-b7b62229/?originalSubdomain=in' },
+    { name: 'Ganesh Naidu', role: 'General Manager;Head of Administration & Facilities', photo: 'pic/ganeshnaidu.png', linkedin: 'https://www.linkedin.com/in/ganesh-naidu-a9058b1b1/' },
     { name: 'Raj Kumar Daheriya', role: 'Head of Service Delivery', photo: 'pic/Raj Kumar Daheriya.jpg', linkedin: 'https://www.linkedin.com/in/rajkumar-daheriya-a8019547/' },
     { name: 'Neeraj Agarwal ', role: 'Chief Executive Officer; Ruralshores Skill Academy', photo: 'misc/Neeraj photo 2.jpg', linkedin: 'https://www.linkedin.com/in/neeraj-agarwal-706343/?originalSubdomain=in' },
   ];
@@ -712,6 +728,7 @@ document.addEventListener('click', (e) => {
       url:'https://www.ruralshoresskillsacademy.com/kamleshs-role-in-shaping-careers-and-confidence-in-rural-india/kamleshs-role-in-shaping-careers-and-confidence-in-rural-india/',
       content:'<p>A look at training that blends BFSI skills with communication and workplace readiness. <a href="https://www.ruralshoresskillsacademy.com/kamleshs-role-in-shaping-careers-and-confidence-in-rural-india/kamleshs-role-in-shaping-careers-and-confidence-in-rural-india/" target="_blank" rel="noopener">Read full story</a>.</p>'
     },
+    
   ];
 
   // Helpers
@@ -1010,6 +1027,7 @@ document.addEventListener('click', (e) => {
 
   // Sample data — replace/add with real newsroom items
   const NEWS = [
+    
     { id:'n4', title:'From Villages to Value: Rural Workforces Win', date:'2025-08-18', cat:'insights', img:'https://www.ruralshoresskillsacademy.com/wp-content/uploads/2025/08/Rural-Talent-Rapid-Results.png',
       excerpt:'Rural talent is emerging as a strategic edge for businesses seeking agility and scale.', url:'https://www.ruralshoresskillsacademy.com/kamleshs-role-in-shaping-careers-and-confidence-in-rural-india/from-villages-to-value-why-business-leaders-betting-on-rural-workforces-are-winning-big/' },
     { id:'n5', title:'Brand Marketing – Making Field Ops Worthwhile', date:'2025-08-13', cat:'insights', img:'pic/skillDevImg.jpeg',
